@@ -1,4 +1,4 @@
-﻿package com.diego.crediya.domain.port;
+package com.diego.crediya.domain.port;
 
 import com.diego.crediya.domain.model.Solicitante;
 

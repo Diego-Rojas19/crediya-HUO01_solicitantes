@@ -1,4 +1,4 @@
-﻿package com.diego.crediya.infrastructure.drivenadapter.jpa;
+package com.diego.crediya.infrastructure.drivenadapter.jpa;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;

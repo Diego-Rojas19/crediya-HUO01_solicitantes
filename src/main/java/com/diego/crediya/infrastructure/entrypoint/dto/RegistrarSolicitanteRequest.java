@@ -1,4 +1,4 @@
-﻿
+
 package com.diego.crediya.infrastructure.entrypoint.dto;
 
 import jakarta.validation.constraints.DecimalMax;

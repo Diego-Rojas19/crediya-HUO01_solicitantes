@@ -1,4 +1,4 @@
-﻿package com.diego.crediya.domain.usecase;
+package com.diego.crediya.domain.usecase;
 
 import com.diego.crediya.domain.model.Solicitante;
 import com.diego.crediya.domain.port.SolicitanteRepository;

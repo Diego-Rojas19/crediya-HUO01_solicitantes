@@ -1,4 +1,4 @@
-﻿
+
 package com.diego.crediya.domain.model;
 
 import java.math.BigDecimal;

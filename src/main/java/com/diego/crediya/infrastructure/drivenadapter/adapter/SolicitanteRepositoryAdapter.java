@@ -1,4 +1,4 @@
-﻿
+
 package com.diego.crediya.infrastructure.drivenadapter.adapter;
 
 import com.diego.crediya.domain.model.Solicitante;

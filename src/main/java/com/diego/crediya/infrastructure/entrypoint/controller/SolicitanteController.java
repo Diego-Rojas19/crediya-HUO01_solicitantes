@@ -1,4 +1,4 @@
-﻿package com.diego.crediya.infrastructure.entrypoint.controller;
+package com.diego.crediya.infrastructure.entrypoint.controller;
 
 import com.diego.crediya.domain.model.Solicitante;
 import com.diego.crediya.domain.usecase.RegistrarSolicitanteUseCase;

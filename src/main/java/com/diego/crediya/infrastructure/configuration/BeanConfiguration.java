@@ -1,4 +1,4 @@
-﻿
+
 package com.diego.crediya.infrastructure.configuration;
 
 import com.diego.crediya.domain.port.SolicitanteRepository;
