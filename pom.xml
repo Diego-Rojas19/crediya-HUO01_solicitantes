@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.diego</groupId>
-    <artifactId>crediya-autenticacion-diego</artifactId>
+    <artifactId>crediya-HUO01_solicitantes</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>crediya-autenticacion-diego</name>
-    <description>crediya-autenticacion-diego</description>
+    <name>crediya-HUO01_solicitantes</name>
+    <description>crediya-HUO01_solicitantes</description>
     <url/>
     <licenses>
         <license/>

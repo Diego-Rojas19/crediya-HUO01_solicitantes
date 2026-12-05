@@ -119,7 +119,7 @@ ConfiguraciÃ³n:
 
 ## Repositorio
 
-https://github.com/Diego-Rojas19/crediya-autenticacion-diego
+https://github.com/Diego-Rojas19/crediya-HUO01_solicitantes
 
 **Proyecto:** CrediYa - Registro de solicitantes  
 **Historia de usuario:** HU-001  
